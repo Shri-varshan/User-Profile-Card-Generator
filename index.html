@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <main class="page-shell">
+        <section class="form-panel">
+            <h1>Profile Card Generator</h1>
+            <form id="profileForm">
+                <label>
+                    Name
+                    <input type="text" id="nameInput" placeholder="Jane Doe" required />
+                </label>
+                <label>
+                    Bio
+                    <textarea id="bioInput" rows="4" placeholder="A short bio..." required></textarea>
+                </label>
+                <label>
+                    Image URL
+                    <input type="url" id="imageInput" placeholder="https://example.com/avatar.jpg" required />
+                </label>
+                <button type="submit">Generate Profile Card</button>
+                <p id="statusMessage" class="status"></p>
+            </form>
+        </section>
+        <section class="preview-panel">
+            <h2>Profile Preview</h2>
+            <div id="profilePreview" class="profile-preview">
+                <p class="empty-message">Enter your details and click the button to render a profile card.</p>
+            </div>
+        </section>
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+</html>
